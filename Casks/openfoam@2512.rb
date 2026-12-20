@@ -7,10 +7,7 @@ cask "openfoam@2512" do
   desc "Open-source toolbox for Computational Fluid Dynamics (CFD)"
   homepage "https://github.com/gerlero/openfoam-app/"
 
-  livecheck do
-    url :url
-    strategy :github_latest
-  end
+  deprecate! date: "2026-12-19", because: :discontinued
 
   depends_on arch: :arm64
   depends_on macos: :sequoia
