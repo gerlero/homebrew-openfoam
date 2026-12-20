@@ -14,14 +14,20 @@ This repository defines a [custom tap](https://docs.brew.sh/Taps) for [Homebrew]
     ```bash
     brew install gerlero/openfoam/openfoam
     ```
-    
+
+* `openfoam@2612`: **OpenFOAM-v2612.app**
+
+    ```bash
+    brew install gerlero/openfoam/openfoam@2612
+    ```
+
 * `openfoam@2606`: **OpenFOAM-v2606.app**
 
     ```bash
     brew install gerlero/openfoam/openfoam@2606
     ```
 
-* `openfoam@2512`: **OpenFOAM-v2512.app**
+* `openfoam@2512`: **OpenFOAM-v2512.app** (deprecated)
 
     ```bash
     brew install gerlero/openfoam/openfoam@2512
