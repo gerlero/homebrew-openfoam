@@ -1,6 +1,6 @@
 cask "openfoam@2606" do
-  version "2.3.0"
-  sha256 "10fc647fe8438ba2b20539f0aade93556e69d825b50b57deb4dd9ac77c768d0e"
+  version "2.3.1"
+  sha256 "f288453a467aee4d6aa411302f49dc5c9a873366873f35b2892cacab34c92654"
 
   url "https://github.com/gerlero/openfoam-app/releases/download/v#{version}/openfoam2606-app.zip"
   name "OpenFOAM"
