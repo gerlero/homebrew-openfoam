@@ -12,6 +12,7 @@ cask "openfoam@2612" do
     strategy :github_latest
   end
 
+  conflicts_with cask: "gerlero/openfoam/openfoam"
   depends_on arch: :arm64
   depends_on macos: :sequoia
 
