@@ -9,7 +9,7 @@ This repository defines a [custom tap](https://docs.brew.sh/Taps) for [Homebrew]
 
 ### OpenFOAM.app: Native OpenFOAM for macOS (https://github.com/gerlero/openfoam-app)
 
-* `openfoam`: **OpenFOAM.app** (latest OpenFOAM version—currently v2606)
+* `openfoam`: **OpenFOAM.app** (latest OpenFOAM version—currently v2612)
 
     ```bash
     brew install gerlero/openfoam/openfoam
